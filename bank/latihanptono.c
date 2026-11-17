@@ -2,7 +2,7 @@
 
 main()
 {
-    int harga, total = 0, subtotal, kembalian, pilihan, jenis, jumlah, bayar;
+    int harga = 0, total = 0, subtotal, kembalian, pilihan, jenis, jumlah, bayar;
     puts("1.Mie");
     puts("2.Kopi");
     puts("3.Teh");
@@ -84,15 +84,15 @@ main()
         }
         break;
     }
-    printf("Masukan Jumlah yg ingin di beli");
+    puts("Masukan Jumlah yg ingin di beli");
     scanf("%d", &jumlah);
 
     subtotal = harga * jumlah;
     total = total + subtotal;
 
-    printf("totalnya jadi %d", total);
-    printf("Bayar jangan kabur anjing");
-    scanf("%d", bayar);
+    printf("totalnya jadi %d\n", total);
+    printf("Masukan uang kamu : ");
+    scanf("%d", &bayar);
 
     if (bayar >= total)
     {
