@@ -2,7 +2,7 @@
 
 main()
 {
-    int harga, total, subtotal, kembalian, pilihan, jenis, jumlah;
+    int harga, total = 0, subtotal, kembalian, pilihan, jenis, jumlah, bayar;
     puts("1.Mie");
     puts("2.Kopi");
     puts("3.Teh");
@@ -89,4 +89,19 @@ main()
 
     subtotal = harga * jumlah;
     total = total + subtotal;
+
+    printf("totalnya jadi %d", total);
+    printf("Bayar jangan kabur anjing");
+    scanf("%d", bayar);
+
+    if (bayar >= total)
+    {
+        kembalian = bayar - total;
+        printf("kembalian Rp. %d", kembalian);
+    }
+    else
+    {
+        printf("Uang anda kurang");
+    }
+    
 }
